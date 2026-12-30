@@ -1,5 +1,6 @@
 @echo off
 title Aura 3D installer
+set "AURADIR=%~dp0"
 powershell -NoProfile -ExecutionPolicy Bypass -Command "$s=Get-Content -LiteralPath '%~f0' -Raw; iex $s.Substring($s.LastIndexOf('#PS#'))"
 echo.
 pause
@@ -34,7 +35,9 @@ try {
   if(!$serial){ Write-Host ''; Write-Host '  No headset found. Check these, then run this again:' -ForegroundColor Red; Write-Host '   - Developer mode / USB debugging is on (the web page shows how)'; Write-Host '   - The cable carries data, not only power'; return }
   Write-Host "  Found: $name" -ForegroundColor Green
   Write-Host '  Downloading the newest Aura 3D...'; $file=Join-Path $dir $apk
-  $ErrorActionPreference='Stop'; Invoke-WebRequest ($base+$apk) -OutFile $file -UseBasicParsing; $ErrorActionPreference='Continue'
+  $local=Join-Path $env:AURADIR $apk; $ErrorActionPreference='Stop'
+  try { Invoke-WebRequest ($base+$apk) -OutFile $file -UseBasicParsing } catch { if(Test-Path -LiteralPath $local){ Write-Host '  Using the copy in this folder.'; $file=$local } else { throw } }
+  $ErrorActionPreference='Continue'
   Write-Host '  Installing...'; $out=(& $adb -s $serial install -r $file 2>&1 | Out-String)
   if($out -match 'Success'){ Write-Host ''; Write-Host '  DONE! Aura 3D is on your headset.' -ForegroundColor Green; if($apk -match 'Quest'){ Write-Host '  Look in your app library. If you don''t see it, check Unknown Sources.' } else { Write-Host '  Look for Aura 3D in your apps.' } }
   else { Write-Host '  It didn''t install. The headset said:' -ForegroundColor Red; Write-Host $out }
