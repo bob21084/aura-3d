@@ -6,7 +6,7 @@ Plays your own 3D movies from your OpenDrive on a giant screen, inside the Majes
 |:--:|:--:|
 | [**⬇ Download for Aura**](https://github.com/bob21084/aura-3d/raw/main/downloads/Aura-3D.apk) | [**⬇ Download for Quest**](https://github.com/bob21084/aura-3d/raw/main/downloads/Aura-3D-Quest3.apk) |
 
-**On a Windows PC:** [**⬇ Installer for both headsets**](https://github.com/bob21084/aura-3d/raw/main/downloads/Install-Aura-3D.bat). Plug in the headset, open the file, and it installs the right version by itself.
+**On a Windows PC:** [**⬇ Installer for both headsets**](https://github.com/bob21084/aura-3d/raw/main/downloads/Install-Aura-3D.zip). Plug in the headset, open the zip, then open the file inside it. It installs the right version by itself.
 
 ![The Majestic room](images/majestic.jpg)
 ![The rave club](images/rave.jpg)
@@ -30,7 +30,7 @@ Meta needs this one-time setup before a Quest will take apps from outside its st
 Then:
 
 1. Plug the Quest into the PC with a USB cable that carries data.
-2. Open **Install-Aura-3D.bat**. If Windows shows a blue warning, press **More info**, then **Run anyway**.
+2. Open the installer zip, then **Install-Aura-3D.bat** inside it. If Windows shows a blue warning, press **More info**, then **Run anyway**.
 3. Put on the Quest. When it asks **Allow USB debugging?**, choose **Always allow**.
 
 If the PC never finds the Quest, install Meta's **Oculus ADB Drivers** for Windows from developers.meta.com, then try again.
