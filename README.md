@@ -4,9 +4,11 @@
 
 **On the glasses:** press the button, open the file, press **Install**. That's it.
 
-[![Install on Quest 3](images/btn-quest.png)](https://github.com/bob21084/aura-3d/raw/main/downloads/Install-Aura-3D.zip)
+[![Install on Quest 3](images/btn-quest.png)](https://github.com/bob21084/aura-3d/raw/main/downloads/Aura-3D-Quest3.apk)
 
-**On a Windows PC:** plug in the Quest, press the button, open the file inside the zip. The Quest needs [Developer Mode](#quest-developer-mode-one-time) on first, one time.
+**On the Quest:** press the button in the Quest's browser, then open your APK installer app, pick **Aura-3D-Quest3** in Download, and press **Install**.
+
+No APK installer app on your Quest? Use a Windows PC: plug in the Quest, get the [**PC installer**](https://github.com/bob21084/aura-3d/raw/main/downloads/Install-Aura-3D.zip) and open the file inside the zip. The Quest needs [Developer Mode](#quest-developer-mode-one-time) on first, one time.
 
 You only do this once. After that, the app shows an **Update** button when there's a new version.
 
@@ -30,7 +32,7 @@ Hands work too: point and pinch. On the Aura you can also use the puck.
 
 ## Quest Developer Mode (one time)
 
-Meta requires this for any app from outside its store.
+Only needed for the PC installer.
 
 1. Sign in at **developers.meta.com** with your Meta account, create a free organization (any name) and verify your account.
 2. In the **Meta Horizon** app on your phone: Menu > Devices > your Quest > Headset settings > **Developer mode** > on. Restart the Quest.
