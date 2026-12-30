@@ -1,5 +1,9 @@
 # Release notes
 
+## 1.3
+
+- Updates itself: when there's a new version, an Update button shows up in your movie list
+
 ## 1.2
 
 - Works on Meta Quest 3 and 3S as well as the XREAL Aura

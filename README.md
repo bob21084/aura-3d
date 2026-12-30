@@ -1,49 +1,19 @@
 # Aura 3D
 
-Plays your own 3D movies from your OpenDrive on a giant screen, inside the Majestic, a rave club, or a blacked-out room.
+[![Install on Aura](images/btn-aura.png)](https://github.com/bob21084/aura-3d/raw/main/downloads/Aura-3D.apk)
 
-| XREAL Aura | Meta Quest 3 / 3S |
-|:--:|:--:|
-| [**⬇ Download for Aura**](https://github.com/bob21084/aura-3d/raw/main/downloads/Aura-3D.apk) | [**⬇ Download for Quest**](https://github.com/bob21084/aura-3d/raw/main/downloads/Aura-3D-Quest3.apk) |
+**On the glasses:** press the button, open the file, press **Install**. That's it.
 
-**On a Windows PC:** [**⬇ Installer for both headsets**](https://github.com/bob21084/aura-3d/raw/main/downloads/Install-Aura-3D.zip). Plug in the headset, open the zip, then open the file inside it. It installs the right version by itself.
+[![Install on Quest 3](images/btn-quest.png)](https://github.com/bob21084/aura-3d/raw/main/downloads/Install-Aura-3D.zip)
+
+**On a Windows PC:** plug in the Quest, press the button, open the file inside the zip. The Quest needs [Developer Mode](#quest-developer-mode-one-time) on first, one time.
+
+You only do this once. After that, the app shows an **Update** button when there's a new version.
 
 ![The Majestic room](images/majestic.jpg)
 ![The rave club](images/rave.jpg)
 
-## XREAL Aura: straight on the glasses, no PC
-
-1. On the glasses, open Chrome and go to **github.com/bob21084/aura-3d**
-2. Press **Download for Aura**, then open the file when it finishes.
-3. If it asks, let Chrome install apps, then press **Install**.
-
-If the glasses won't allow it, use the PC installer. First turn on USB debugging: Settings > About device, tap **Build number** 7 times, then Settings > Developer options > **USB debugging**.
-
-## Meta Quest 3: with the PC installer
-
-Meta needs this one-time setup before a Quest will take apps from outside its store:
-
-1. On a computer, sign in at **developers.meta.com** with your Meta account, create a free organization (any name) and verify your account.
-2. On your phone, open the **Meta Horizon** app: Menu > Devices > your Quest > Headset settings > **Developer mode** > on.
-3. Restart the Quest.
-
-Then:
-
-1. Plug the Quest into the PC with a USB cable that carries data.
-2. Open the installer zip, then **Install-Aura-3D.bat** inside it. If Windows shows a blue warning, press **More info**, then **Run anyway**.
-3. Put on the Quest. When it asks **Allow USB debugging?**, choose **Always allow**.
-
-If the PC never finds the Quest, install Meta's **Oculus ADB Drivers** for Windows from developers.meta.com, then try again.
-
-Aura 3D shows up in your app library. If you don't see it, look under **Unknown Sources**.
-
-Current version: **1.2** ([what's new](RELEASE-NOTES.md))
-
-## Updating
-
-Do the same thing again. The links always give the newest version, and your sign-in and resume points stay.
-
-## Buttons
+<details><summary><b>Controller buttons</b></summary>
 
 | | Quest controllers | Xbox controller |
 |---|---|---|
@@ -55,6 +25,28 @@ Do the same thing again. The links always give the newest version, and your sign
 | Skip 5 minutes | | LT / RT |
 
 Hands work too: point and pinch. On the Aura you can also use the puck.
+
+</details>
+
+## Quest Developer Mode (one time)
+
+Meta requires this for any app from outside its store.
+
+1. Sign in at **developers.meta.com** with your Meta account, create a free organization (any name) and verify your account.
+2. In the **Meta Horizon** app on your phone: Menu > Devices > your Quest > Headset settings > **Developer mode** > on. Restart the Quest.
+3. When you plug it in, put it on and choose **Always allow**.
+
+<details><summary><b>If something gets in the way</b></summary>
+
+- **Aura asks about unknown apps:** allow Chrome, then press Install again.
+- **Aura still won't install it:** turn on USB debugging (Settings > About device, tap Build number 7 times, then Developer options), plug it into the PC and use the PC installer. It works for both headsets.
+- **Windows shows a blue warning:** press More info, then Run anyway.
+- **The PC never finds the Quest:** install Meta's Oculus ADB Drivers from developers.meta.com.
+- **Can't see the app on the Quest:** look under Unknown Sources in the app library.
+
+</details>
+
+Version **1.3** ([what's new](RELEASE-NOTES.md))
 
 ## Photo credits
 
