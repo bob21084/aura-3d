@@ -8,7 +8,7 @@ exit /b
 #PS#
 $ErrorActionPreference='Stop'; $ProgressPreference='SilentlyContinue'
 [Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12
-$base='https://github.com/bob21084/aura-3d/releases/latest/download/'
+$base='https://github.com/bob21084/aura-3d/raw/main/downloads/'
 $dir=Join-Path $env:LOCALAPPDATA 'Aura3DInstaller'; New-Item -ItemType Directory -Force $dir | Out-Null
 $adb=Join-Path $dir 'platform-tools\adb.exe'
 Write-Host ''; Write-Host '  AURA 3D INSTALLER' -ForegroundColor Yellow; Write-Host '  Works for XREAL Aura and Meta Quest 3'; Write-Host ''

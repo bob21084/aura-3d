@@ -4,9 +4,9 @@ Plays your own 3D movies from your OpenDrive on a giant screen, inside the Majes
 
 | XREAL Aura | Meta Quest 3 / 3S |
 |:--:|:--:|
-| [**⬇ Download for Aura**](https://github.com/bob21084/aura-3d/releases/latest/download/Aura-3D.apk) | [**⬇ Download for Quest**](https://github.com/bob21084/aura-3d/releases/latest/download/Aura-3D-Quest3.apk) |
+| [**⬇ Download for Aura**](https://github.com/bob21084/aura-3d/raw/main/downloads/Aura-3D.apk) | [**⬇ Download for Quest**](https://github.com/bob21084/aura-3d/raw/main/downloads/Aura-3D-Quest3.apk) |
 
-**On a Windows PC:** [**⬇ Installer for both headsets**](https://github.com/bob21084/aura-3d/releases/latest/download/Install-Aura-3D.bat). Plug in the headset, open the file, and it installs the right version by itself.
+**On a Windows PC:** [**⬇ Installer for both headsets**](https://github.com/bob21084/aura-3d/raw/main/downloads/Install-Aura-3D.bat). Plug in the headset, open the file, and it installs the right version by itself.
 
 ![The Majestic room](images/majestic.jpg)
 ![The rave club](images/rave.jpg)
@@ -36,6 +36,8 @@ Then:
 If the PC never finds the Quest, install Meta's **Oculus ADB Drivers** for Windows from developers.meta.com, then try again.
 
 Aura 3D shows up in your app library. If you don't see it, look under **Unknown Sources**.
+
+Current version: **1.2** ([what's new](RELEASE-NOTES.md))
 
 ## Updating
 
