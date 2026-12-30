@@ -33,6 +33,8 @@ Then:
 2. Open **Install-Aura-3D.bat**. If Windows shows a blue warning, press **More info**, then **Run anyway**.
 3. Put on the Quest. When it asks **Allow USB debugging?**, choose **Always allow**.
 
+If the PC never finds the Quest, install Meta's **Oculus ADB Drivers** for Windows from developers.meta.com, then try again.
+
 Aura 3D shows up in your app library. If you don't see it, look under **Unknown Sources**.
 
 ## Updating
